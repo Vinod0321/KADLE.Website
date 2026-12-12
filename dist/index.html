@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="KADLE — Woven is not in threads, it is in the rhythm of confidence.">
+  <title>KADLE — Wear Your Confidence</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--ink:#181916;--paper:#f5f2ec;--lime:#d8ec59;--muted:#76776f;--line:rgba(24,25,22,.18);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit}
+    .announcement{height:34px;background:var(--ink);color:#f7f5ef;display:flex;justify-content:center;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+    header{height:78px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+    .wordmark{font-size:30px;font-weight:700;letter-spacing:.2em}.nav{display:flex;align-items:center;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}.nav a{transition:opacity .2s}.nav a:hover{opacity:.56}.nav-cta{border:1px solid var(--ink);border-radius:99px;padding:12px 19px}
+    .hero{min-height:650px;height:min(760px,calc(100vh - 112px));position:relative;overflow:hidden;background:#b4a690;display:flex;align-items:flex-end;color:#fff}
+    .hero-art{position:absolute;inset:0;background:#b4a690}.hero-art img{width:100%;height:100%;object-fit:cover;object-position:center 45%}.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,17,15,.72) 0%,rgba(13,17,15,.34) 44%,rgba(13,17,15,.02) 100%),linear-gradient(0deg,rgba(13,17,15,.42),transparent 52%)}
+    .hero-copy{position:relative;z-index:1;padding:0 8vw 76px;max-width:900px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:20px}.hero h1{font:500 clamp(54px,8vw,112px)/.97 var(--serif);letter-spacing:-.045em;margin:0 0 24px;max-width:800px}.hero p{font-size:clamp(15px,1.5vw,19px);line-height:1.6;max-width:480px;margin:0 0 34px;color:rgba(255,255,255,.88)}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 23px;border-radius:99px;background:var(--lime);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#e5f77a}.scroll-note{position:absolute;right:5vw;bottom:40px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;writing-mode:vertical-rl}
+    .ticker{background:var(--lime);padding:18px 0;overflow:hidden;white-space:nowrap;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.ticker span{padding:0 38px}.ticker .star{font-size:17px}
+    section{padding:110px 8vw}.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:start}.section-kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.intro h2,.story h2{font:500 clamp(38px,5vw,68px)/1.05 var(--serif);letter-spacing:-.035em;margin:16px 0}.intro-copy{font-size:18px;line-height:1.75;max-width:650px;padding-top:18px}.intro-copy p{margin:0 0 18px}.underlined{display:inline-block;margin-top:20px;border-bottom:1px solid var(--ink);padding-bottom:7px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    .collection{background:#e8e5dc;padding-top:94px;padding-bottom:106px}.collection-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.collection h2{font:500 clamp(40px,6vw,76px)/1 var(--serif);margin:12px 0 0;letter-spacing:-.04em}.collection-head p{max-width:300px;color:#60615a;line-height:1.6;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{min-width:0}.card-art{height:420px;position:relative;overflow:hidden;background:#bbb3a2}.card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.34),transparent 46%)}.card-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.card:hover .card-image{transform:scale(1.035)}
+    .card-label{position:absolute;z-index:2;left:20px;bottom:20px;color:white;font-size:10px;letter-spacing:.18em;text-transform:uppercase}.card-caption{display:flex;justify-content:space-between;gap:15px;padding-top:15px;font-size:13px}.card-caption strong{font-weight:600}.card-caption span{color:#6e7068}
+    .story{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.story-visual{min-height:0;position:relative;overflow:hidden;background:#f5f0e5;display:flex;align-items:center;justify-content:center}.story-visual img{display:block;width:100%;height:auto;object-fit:contain}.story-copy p{font-size:16px;line-height:1.8;color:#c5c5bb;max-width:530px}.story .section-kicker{color:#c8d86a}.story .underlined{border-color:var(--lime);color:var(--lime)}
+    .closing{background:var(--lime);text-align:center;padding:100px 20px}.closing .section-kicker{color:#3b4121}.closing h2{font:500 clamp(40px,7vw,88px)/1 var(--serif);letter-spacing:-.04em;margin:18px auto 26px;max-width:950px}.closing p{max-width:480px;margin:0 auto 30px;line-height:1.7;color:#3b4121;font-size:15px}.closing .button{background:var(--ink);color:white}
+    footer{background:var(--ink);color:#f3f1e9;padding:35px 5vw;display:flex;justify-content:space-between;align-items:center;gap:24px}.foot-brand{font-weight:700;letter-spacing:.2em}.foot-tag{font:italic 14px var(--serif);color:#c9c9bf}.foot-copy{font-size:11px;color:#a7a89f}
+    @media(max-width:760px){header{height:68px;padding:0 5vw}.wordmark{font-size:24px}.nav{gap:0}.nav a:not(.nav-cta){display:none}.nav-cta{padding:10px 14px;font-size:10px}.hero{min-height:690px;height:calc(100svh - 102px)}.hero-art img{object-position:58% center}.hero-copy{padding:0 7vw 70px}.intro{grid-template-columns:1fr;gap:10px;padding-top:75px;padding-bottom:75px}.intro-copy{padding-top:0;font-size:16px}.collection{padding:75px 6vw}.collection-head{display:block}.collection-head p{margin-top:18px}.cards{grid-template-columns:1fr;gap:30px}.card-art{height:390px}.story{grid-template-columns:1fr;padding:78px 7vw;gap:35px}.story-visual{min-height:0;order:2}.story-copy{order:1}.closing{padding:80px 7vw}footer{flex-direction:column;text-align:center;padding:32px 6vw}.scroll-note{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="announcement">A new rhythm is taking shape</div>
+  <header>
+    <a class="wordmark" href="#top" aria-label="KADLE home">KADLE</a>
+    <nav class="nav" aria-label="Main navigation"><a href="#collection">The edit</a><a href="#story">Our point of view</a><a class="nav-cta" href="#closing">Stay close</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-label="KADLE campaign introduction">
+      <div class="hero-art"><img src="assets/campaign-group.webp" alt="Three KADLE models wearing relaxed black, ivory, and olive looks in a sunlit stone courtyard"></div>
+      <div class="hero-copy"><div class="eyebrow">KADLE · Wear your confidence</div><h1>Own your<br>own rhythm.</h1><p>Woven is not in threads, it is in the rhythm of confidence.</p><a class="button" href="#collection">Explore the edit</a></div>
+      <div class="scroll-note">Discover KADLE · Scroll</div>
+    </section>
+    <div class="ticker" aria-label="Brand tagline"><span>Wear your confidence</span><span class="star">✳</span><span>Move to your own rhythm</span><span class="star">✳</span><span>Wear your confidence</span><span class="star">✳</span><span>Move to your own rhythm</span></div>
+    <section class="intro">
+      <div><div class="section-kicker">The feeling behind the fit</div><h2>Style that<br>moves with you.</h2></div>
+      <div class="intro-copy"><p>KADLE is a fashion idea built around a simple belief: confidence is personal. It shows up in the way you move, the details you choose, and the space you make your own.</p><p>Our first collection preview brings together everyday ease and a sharper point of view. This is the beginning—made for people who set their own pace.</p><a class="underlined" href="#story">Get to know KADLE</a></div>
+    </section>
+    <section class="collection" id="collection">
+      <div class="collection-head"><div><div class="section-kicker">A first look</div><h2>The KADLE edit</h2></div><p>Three directions for a wardrobe with its own point of view. Collection preview—details coming soon.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-art"><img class="card-image" src="assets/look-women-structured.webp" alt="Model in a charcoal wrap jacket and ivory trousers"><div class="card-label">01 · Ease</div></div><div class="card-caption"><strong>Relaxed layers</strong><span>Effort in motion</span></div></article>
+        <article class="card"><div class="card-art"><img class="card-image" src="assets/look-women-relaxed.webp" alt="Model in a relaxed charcoal top and cream trousers beside a reflecting pool"><div class="card-label">02 · Form</div></div><div class="card-caption"><strong>Everyday essentials</strong><span>Made to be yours</span></div></article>
+        <article class="card"><div class="card-art"><img class="card-image" src="assets/look-men-tailored.webp" alt="Model in a black overshirt and ivory trousers"><div class="card-label">03 · Presence</div></div><div class="card-caption"><strong>Statement pieces</strong><span>Take your space</span></div></article>
+      </div>
+    </section>
+    <section class="story" id="story">
+      <div class="story-visual"><img src="assets/kadle-brand-lockup.webp" alt="KADLE brand mark and tagline: Woven is not in threads; it is in the rhythm of confidence."></div>
+      <div class="story-copy"><div class="section-kicker">Our point of view</div><h2>Woven is not in threads, it is in the rhythm of confidence.</h2><p>Clothing is what you put on. Confidence is what you bring to it. KADLE is here for the self-expression in between: the quiet certainty, the unexpected detail, the rhythm that is yours alone.</p><a class="underlined" href="#closing">Stay with the story</a></div>
+    </section>
+    <section class="closing" id="closing"><div class="section-kicker">The beginning of something</div><h2>Find your rhythm.<br>Wear it out.</h2><p>KADLE is taking shape. The first collection preview is here; launch and product details will be added when they are ready.</p><a class="button" href="#top">Back to the beginning</a></section>
+  </main>
+  <footer><a class="foot-brand" href="#top">KADLE</a><div class="foot-tag">Woven is not in threads, it is in the rhythm of confidence.</div><div class="foot-copy">© 2026 KADLE · Brand preview</div></footer>
+</body>
+</html>
